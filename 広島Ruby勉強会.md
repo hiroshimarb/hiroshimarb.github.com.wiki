@@ -9,7 +9,7 @@
 
 * るりまを読む - Module
 * 今月の活動報告
-** hiroshimarb-gem
+  * hiroshimarb-gem
 * OSC 広島 2012 事前準備確認
 
 ### 参加者
