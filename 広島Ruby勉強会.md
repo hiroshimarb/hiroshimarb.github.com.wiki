@@ -11,6 +11,8 @@
 * 今月の活動報告
   * hiroshimarb-gem
 * LTとか
+  * negにとってLT: [slides](https://speakerdeck.com/u/jmettraux/p/neg-a-neg-narser) / [source](https://github.com/jmettraux/neg)
+  * (英語) 本のおすすめ: [Practical Object-Oriented Design in Ruby](http://books.google.co.jp/books/about/Practical_Object_Oriented_Design_in_Ruby.html?id=mY2rtgAACAAJ&redir_esc=y)
 * OSC 広島 2012 事前準備確認
 
 ### 参加者
