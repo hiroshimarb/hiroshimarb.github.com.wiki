@@ -8,11 +8,10 @@
 ### 内容
 
 * るりまを読む - Class,Range
-* LT 1
-* LT 2
-* なにか
-* おまけ
-* 質問タイム
+* MobileIP
+* Rails jQuery
+* Padrino
+* vagrant
 
 ## 広島Ruby 勉強会 #024
 
