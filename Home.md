@@ -1,1 +1,1 @@
-Welcome to the hiroshimarb.github.com wiki!
+* [[広島Ruby勉強会]]
