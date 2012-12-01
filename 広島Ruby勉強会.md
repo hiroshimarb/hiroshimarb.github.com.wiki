@@ -7,7 +7,7 @@
 
 ### 内容
 
-* るりまを読む - Hash
+* [るりまを読む - Hash](https://github.com/eiel/rurema_review/blob/master/Hash/index.md)
 * CodeIQ
 * なにか
 
