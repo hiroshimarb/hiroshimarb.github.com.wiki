@@ -7,13 +7,13 @@
 
 ### 内容
 
-* [るりまを読む - Hash](https://github.com/eiel/rurema_review/blob/master/Hash/index.md)
-* CodeIQ
+* [るりまを読む - Hash](https://github.com/eiel/rurema_review/blob/master/Hash/index.md) - [@eielh](https://github.com/eiel)
+* [CodeIQ](https://codeiq.jp/), [InstallManiax](http://maniax.jp/)の紹介 - [@tkt](https://github.com/takata)
 * なにか
 
 ### 参加者
 
-7 人
+9 人
 
 ## 広島Ruby 勉強会 #025
 
