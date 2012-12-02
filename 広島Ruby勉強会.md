@@ -10,6 +10,8 @@
 * [るりまを読む - Hash](https://github.com/eiel/rurema_review/blob/master/Hash/index.md) - [@eielh](https://github.com/eiel)
 * [CodeIQ](https://codeiq.jp/), [InstallManiax](http://maniax.jp/)の紹介 - [@tkt](https://github.com/takata)
 * ネットワークをプログラミング - [@nouveau1969](https://github.com/nuubou)
+* rackの概説 - [@eielh](https://github.com/eiel)
+*  - [@pecosantoyobe](https://github.com/furu)
 
 ### 参加者
 
