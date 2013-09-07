@@ -1,5 +1,5 @@
 広島のRubyコミュニティです。1月と5月を除いた毎月第一土曜日にイベントを開催しています。
-参加者が少ないので、Rubyをメインにおきつつも、関係なこともしています。
+参加者が少ないので、Rubyをメインにおきつつも、関係ないこともしています。
 
 * [ウェブサイト](http://hiroshimarb.github.io/)
 * [Facebook Group](https://www.facebook.com/groups/363147033769168/)
