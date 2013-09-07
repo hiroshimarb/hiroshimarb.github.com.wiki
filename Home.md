@@ -1,4 +1,11 @@
-* [[広島Ruby勉強会]]
+広島のRubyコミュニティです。1月と5月を除いた毎月第一土曜日にイベントを開催しています。
+参加者が少ないので、Rubyをメインにおきつつも、関係なこともしています。
+
+* [ウェブサイト](http://hiroshimarb.github.io/)
+* [Facebook Group](https://www.facebook.com/groups/363147033769168/)
+* [Google Group](https://groups.google.com/forum/?hl=ja#!forum/hiroshimarb)
+
+Facebook Group は非公開にしていますが、気軽に申請していただいて大丈夫です。
 
 活動報告
 =======
